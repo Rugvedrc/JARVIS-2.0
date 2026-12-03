@@ -1,4 +1,9 @@
-# JARVIS 2.0
+# JARVIS 2.0: Self-Improving Multi-Agent AI System in Python
+
+<!-- overview -->
+**JARVIS 2.0 is an open-source multi-agent AI framework** in which a supervisor spawns specialist agents that run code, manage files and keep memory across runs. Python, FastAPI, WebSockets and the NVIDIA LLM API. Agents can run shell commands, so use a disposable environment.
+
+<!-- /overview -->
 
 > **J**ust **A** **R**ather **V**ery **I**ntelligent **S**ystem — an autonomous, self-improving multi-agent AI platform powered by NVIDIA's LLM API.
 
@@ -90,8 +95,6 @@ JARVIS-2.0/
 ├── main.py                  # CLI entry point
 ├── server.py                # FastAPI web server + WebSocket
 ├── self_play.py             # Self-improvement / RL loop CLI
-├── agent.py                 # Standalone legacy agent runner
-├── rugved.py                # Simple calculator CLI (example tool)
 ├── config.py                # Configuration (reads .env)
 ├── requirements.txt
 ├── ui/
@@ -312,3 +315,27 @@ Pull requests are welcome! For significant changes, please open an issue first t
 ## License
 
 This project is open source. See the repository for license details.
+
+## FAQ
+
+### What is JARVIS 2.0?
+
+A supervisor-worker multi-agent system with tools, persistent memory and objective run scoring.
+
+### Does it train the language model?
+
+No. It improves by storing lessons and evolving prompts between runs; model weights do not change.
+
+### Is it safe to run?
+
+Agents execute shell commands. Run it in a container or VM without secrets.
+
+### How is it related to JARVIS 1.0?
+
+[JARVIS](https://github.com/Rugvedrc/JARVIS) is the earlier Streamlit and Gemini chatbot.
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
